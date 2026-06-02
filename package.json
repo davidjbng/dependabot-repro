@@ -12,6 +12,6 @@
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
     "prisma": "7.7.0",
-    "react": "19.1.0"
+    "react": "19.2.7"
   }
 }
